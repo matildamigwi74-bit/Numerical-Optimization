@@ -1,0 +1,9 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.duckdb
+*.pkl
+data/
+runs/
+.env
+.DS_Store
